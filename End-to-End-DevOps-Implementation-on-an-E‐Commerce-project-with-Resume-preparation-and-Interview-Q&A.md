@@ -25,4 +25,7 @@ Logout or restart.
 <img width="1500" height="1418" alt="image" src="https://github.com/user-attachments/assets/ac423379-e3e0-414d-9e03-49e8ff730262" />
 <img width="3176" height="2004" alt="image" src="https://github.com/user-attachments/assets/49206301-527a-493a-8e96-0ad2105b09d0" />
 <img width="1823" height="1187" alt="image" src="https://github.com/user-attachments/assets/2766c253-1c50-49f0-b2f8-a33f35e6e379" />
+<img width="2898" height="784" alt="image" src="https://github.com/user-attachments/assets/dba3b70b-017b-4eba-9785-29a876832e9b" />
+<img width="2740" height="1647" alt="image" src="https://github.com/user-attachments/assets/8657479f-8f0d-4740-82b9-c2d9dda128f8" />
+<img width="2898" height="1192" alt="image" src="https://github.com/user-attachments/assets/8327e21d-d39d-49f5-8a04-de8ac98e492e" />
 
