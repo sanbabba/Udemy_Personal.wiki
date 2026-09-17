@@ -28,4 +28,8 @@ Logout or restart.
 <img width="2898" height="784" alt="image" src="https://github.com/user-attachments/assets/dba3b70b-017b-4eba-9785-29a876832e9b" />
 <img width="2740" height="1647" alt="image" src="https://github.com/user-attachments/assets/8657479f-8f0d-4740-82b9-c2d9dda128f8" />
 <img width="2898" height="1192" alt="image" src="https://github.com/user-attachments/assets/8327e21d-d39d-49f5-8a04-de8ac98e492e" />
+<img width="2488" height="1542" alt="image" src="https://github.com/user-attachments/assets/45db7e36-8383-4e70-a181-a6fdea4f09d8" />
+<img width="3236" height="1384" alt="image" src="https://github.com/user-attachments/assets/e48aedd5-d764-472c-90dc-e352663f2a35" />
+<img width="2756" height="2057" alt="image" src="https://github.com/user-attachments/assets/e61156fd-0444-47bf-9079-5937f9de0d39" />
+<img width="3352" height="1691" alt="image" src="https://github.com/user-attachments/assets/4dee2f7a-426e-4e2e-8bbd-25836bd2db93" />
 
