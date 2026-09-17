@@ -32,4 +32,9 @@ Logout or restart.
 <img width="3236" height="1384" alt="image" src="https://github.com/user-attachments/assets/e48aedd5-d764-472c-90dc-e352663f2a35" />
 <img width="2756" height="2057" alt="image" src="https://github.com/user-attachments/assets/e61156fd-0444-47bf-9079-5937f9de0d39" />
 <img width="3352" height="1691" alt="image" src="https://github.com/user-attachments/assets/4dee2f7a-426e-4e2e-8bbd-25836bd2db93" />
+Deployment and Service: Scaling and Healing.
+<img width="3393" height="1852" alt="image" src="https://github.com/user-attachments/assets/8597c2ac-a54a-4d0e-9e0f-57249305d3f1" />
+
+LABELS and SELECTORS
+<img width="3172" height="1042" alt="image" src="https://github.com/user-attachments/assets/e8fab455-b9a4-42ba-ad0a-bae661e08320" />
 
